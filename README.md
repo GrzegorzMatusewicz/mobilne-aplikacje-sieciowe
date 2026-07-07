@@ -48,10 +48,14 @@ https://jsonplaceholder.typicode.com/posts
 
 ## Uruchomienie projektu
 
-npm install
-npm run web
+1. Zainstaluj zależności:
+
+   npm install
+
+2. Uruchom aplikację w przeglądarce:
+
+   npm run web
 
 ## Informacja
 
 API JSONPlaceholder jest API testowym. Dane wysłane metodą POST nie są zapisywane na stałe na serwerze.
-'@
